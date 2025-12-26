@@ -1,0 +1,7 @@
+{
+  "name": "Daily Money",
+  "description": "A comprehensive personal finance app focused on privacy, offline usage, and financial growth simulation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
